@@ -1,0 +1,48 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Model weights & checkpoints (release via ModelScope, see README)
+*.pth
+*.bin
+*.h5
+*.pt
+*.ckpt
+*.safetensors
+
+# Experiment outputs
+savemodel/
+finetune/
+internal/
+output_dir*/
+*outputs*/
+runs/
+logs/
+eval_results/
+results/
+tb_logs/
+hparams.yml
+
+# Data (never commit patient data or raw images)
+data/
+data_feat/
+features_data/
+# Dataset split lists (regenerate or download, see READMEs)
+MRM/DatasetsSplits/
+WSI/splits/
+WSI/dataset_csv/
+*.zip
+*.tar*
+
+# Environments
+.conda/
+*.conda
+env/
+venv/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
